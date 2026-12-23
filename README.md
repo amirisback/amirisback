@@ -16,8 +16,8 @@
 #### 💻 Tech Stack:
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white)  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
-<img id="imageA" width="110px" height="120px" align="right" src="https://amirisback.github.io/photo-panda-bear-dudu-bubu/bear-panda/panda-rope.gif">
-<img id="imageB" width="110px" height="120px" align="right" src="https://amirisback.github.io/photo-panda-bear-dudu-bubu/bear-panda/bear-rope.gif">
+<img id="imageA" width="110px" height="120px" align="right" src="https://amirisback.github.io/photo-panda-bear-dudu-bubu/bear-panda/panda-funny-dancing.gif">
+<img id="imageB" width="110px" height="120px" align="right" src="https://amirisback.github.io/photo-panda-bear-dudu-bubu/bear-panda/bear-funny-dancing.gif">
 
 #### Support Me :rocket:
 - Wall of Fame Angel Sponsor - [Click Here](https://amirisback.github.io/wall-of-fame-angel-sponsor/)
